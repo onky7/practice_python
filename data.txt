@@ -1,0 +1,11 @@
+python--
+
+1> simple
+2> dynamic - not need to declare datatype
+3> high leval-- human readable language 
+4> intrepeted(compiler of python) which converts the
+   program hight leval language to binary num low leval langauge
+
+
+PMM-- Python memory management 
+PGC-- Python garbage collector
